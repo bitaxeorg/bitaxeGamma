@@ -31,6 +31,8 @@ At the heart of the bitaxeGamma is a BM1370 Bitcoin mining ASIC from the Antmine
 ## PCB Hardware
 This repo contains all of the design files for the PCB. [KiCAD](https://www.kicad.org/) software is used. There is a BOM file for all of the components that get soldered to the PCB. 
 
+You can view the [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fbitaxeorg%2FbitaxeGamma%2Fblob%2Fmain%2FbitaxeGamma.kicad_pro&view=pcb), [BM1370 schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fbitaxeorg%2FbitaxeGamma%2Fblob%2Fmain%2Fbm1370.kicad_sch&view=schematic) and [power supply schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fbitaxeorg%2FbitaxeGamma%2Fblob%2Fmain%2Fpower.kicad_sch&view=schematic) in your browser with ECAD Forge.
+
 - Order PCBs from your favorite PCB shop, like [JLCPCB](https://jlcpcb.com), [SeeedStudio](https://www.seeedstudio.com/fusion_pcb.html), or [PCBWay](https://www.pcbway.com)
     - Gerbers are in the `Manufacturing Files` dir. PCBs are 4-layer, 6mil trace/space and 0.3mm hole compatible. 1oz outer / 0.5oz inner layer thickness works well.
     - Make sure to order stencils too. These are the "paste" layers in the gerbers folder. one for top and one for bottom.
